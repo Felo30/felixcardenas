@@ -1,65 +1,55 @@
-# 👋 ¡Hola! Soy Félix Cárdenas
-## Data Engineer | Optimización de Procesos | Cloud Computing 🚀
+# Félix Cárdenas
+**Senior Data Engineer | AWS · Databricks · Delta Lake · Apache Spark**
 
-Soy un **Ingeniero de Datos** con experiencia en **migraciones a No-Code, integración de sistemas bancarios y automatización en la nube**. Me especializo en **optimización de procesos ETL, gobernanza del dato y calidad de datos**, aplicando mejores prácticas como DAMA y monitoreo con KPIs. Busco un puesto desafiante donde pueda aportar valor y seguir aprendiendo.
-
----
-
-## 💼 Experiencia Profesional
-
-### **Agrology Agro (2023 - 2025)**
-- Diseño y optimización de arquitectura de datos en un **Data Lake** y **Data Warehouse (AWS Glue & Redshift)**.
-- Migración de **PostgreSQL a Amazon Redshift**, optimizando almacenamiento y procesamiento de datos.
-- Automatización de procesos con **AWS Lambda y Glue**, reduciendo tiempos de ejecución y mejorando eficiencia.
-- Desarrollo de **pipelines de datos en Apache Spark**, integrando grandes volúmenes de información.
-- **Web Scraping para SENASA**, estructurando y almacenando datos clave.
-- Implementación de un **sistema de ofuscación de datos con Apache Spark**, garantizando privacidad y seguridad de la información.
-
-### **Simetrik - MercadoLibre (2021 - 2023)**
-- Lideré la **migración de código a una solución No-Code**, optimizando procesos y reduciendo tiempos de desarrollo.
-- Diseño y documentación de la arquitectura de migración, asegurando escalabilidad, seguridad y eficiencia.
-- Implementación de **conexiones SFTP seguras** para transferencia de datos bancarios.
-- **Gestión de Cash Back** para bancos, optimizando conciliación y procesamiento de transacciones.
-- Uso de **herramientas cloud** para la orquestación y monitoreo de procesos en AWS.
-- Deploys en entornos productivos, asegurando estabilidad y optimización de los servicios.
-
-### **Corebi Data & Analytics (2019 - 2021)**
-- Lideré iniciativas de **Calidad de Datos en la Mesa de Gobierno de Datos**, asegurando consistencia y confiabilidad.
-- Desarrollo de **reglas de calidad basadas en DAMA**, implementando controles para garantizar integridad de datos.
-- **Automatización y monitoreo** de calidad de datos en entornos cloud, optimizando procesos y reduciendo intervención manual.
-- Diseño de **KPIs y tableros de monitoreo de calidad de datos** para Telefónica.
-- Colaboración con equipos de negocio y tecnología, alineando la gestión de datos con objetivos estratégicos.
+Ingeniero de Datos con más de 6 años de experiencia diseñando arquitecturas escalables, automatizando pipelines ETL/ELT y liderando migraciones desde entornos on-premise hacia la nube. Actualmente cursando Ingeniería en Computación en la Universidad Nacional de La Plata (UNLP).
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
+## Experiencia Profesional
 
-### **Big Data & Cloud**
-- Apache Spark | Amazon Redshift | Snowflake | AWS Glue | AWS Lambda | S3 | CloudWatch | Secrets Manager
+### **Adelca Acería C.A.** — *Data Engineer* (01/2026 - 04/2026)
+Responsable integral del diseño, desarrollo y puesta en producción del Data Lake corporativo sobre arquitectura Medallion (`Bronze → Silver → Gold`) con **Databricks** y **Delta Lake**.
+- Procesamiento de **+50 tablas transaccionales** desde **SAP DB2 (on-premise)** mediante ingesta incremental con detección de cambios por **hash SHA-256**.
+- Integración multi-fuente conectando **SAP DB2 (JDBC)**, **APIs REST (Beetrack)** y **OData (SAP C4C)** para consolidar ERP, logística y CRM.
+- Modelado analítico de **11 tablas Gold** listas para BI (clientes, materiales, pedidos, facturas, entregas, transporte y cartera) con deduplicación por PK, limpieza de fechas SAP y sincronización de eliminaciones.
+- Orquestación completa en **Databricks Jobs** con logging de auditoría.
 
-### **Procesos ETL & Orquestación**
-- Airflow | Docker | QuickSight | Pandas | PySpark | SQL | PostgreSQL | No-Code Solutions
+### **Banco Galicia** — *Data Engineer* (05/2025 - 12/2025)
+- Diseño, evolución y mantenimiento del ecosistema de datos, participando activamente en la migración de arquitectura **on-premise a AWS**.
+- Desarrollo y optimización de pipelines ETL/ELT distribuidos, automatización de ingestas multi-fuente y modelado en Data Lake.
+- Planificación técnica de migraciones en **AWS (S3, Glue, Lambda, Redshift)**, análisis de requerimientos, documentación técnica y resolución de incidentes.
 
-### **Gobierno del Dato & Monitoreo**
-- DAMA | KPIs | Data Governance | Seguridad de Datos | Ofuscación de Datos
+### **Agrology Agro** — *Ingeniero de Datos* (04/2023 - 02/2025)
+- Diseño e implementación de arquitecturas escalables en **AWS** y liderazgo en migraciones on-premise a cloud.
+- Automatización de procesos ETL con **AWS Lambda** y **AWS Glue**, y construcción de pipelines en **Apache Spark** para **+20M de registros diarios**.
+- Optimización de consultas y costos en **Amazon Redshift**.
+- Implementación de soluciones de scraping y ofuscación de datos sensibles para cumplimiento normativo.
 
-### **Metodologías & Gestión**
-- Scrum | Git | Jira | GitHub Actions | CI/CD
+### **Mercado Libre** — *Data Engineer* (01/2022 - 12/2023)
+- Liderazgo en la migración desde soluciones basadas en código hacia plataformas **No-Code**, reduciendo tiempos de implementación.
+- Implementación de integraciones seguras mediante **SFTP** con **+15 entidades bancarias y financieras**.
+- Desarrollo de pipelines en **Apache Spark** para reportería y analítica interna.
+
+### **COREBI Data & Analytics** — *Data Engineer* (12/2018 - 11/2020)
+- Liderazgo de iniciativas de gobernanza y calidad de datos bajo el marco **DAMA-DMBOK**.
+- Implementación de controles automatizados de calidad en pipelines financieros, **reduciendo errores críticos hasta un 30%**.
+- Desarrollo de dashboards interactivos para **Telefónica Argentina** orientados a monitoreo en tiempo real.
 
 ---
 
-## 🚀 Proyectos Destacados
+## Stack Tecnológico
 
-✅ **Migración de PostgreSQL a Amazon Redshift**: Reducción de costos y mejora en la escalabilidad del almacenamiento y procesamiento de datos.
-✅ **Automatización de procesos en AWS Glue y Lambda**: Reducción del tiempo de ejecución en un 40%.
-✅ **Web Scraping para SENASA**: Extracción, estructuración y almacenamiento de datos clave para análisis de productos.
-✅ **Sistema de Calidad de Datos con DAMA**: Implementación de controles de calidad para mejorar la gobernanza de datos.
-✅ **Pipeline de Datos con Apache Spark**: Integración de grandes volúmenes de información en un Data Lake y Data Warehouse.
+- **Lenguajes:** Python, SQL
+- **Big Data & Lakehouse:** Apache Spark 3.2, PySpark, Databricks, Delta Lake
+- **AWS:** Glue, Lambda, S3, Redshift, Step Functions, Athena, CloudWatch, QuickSight
+- **Bases de Datos & On-Premise:** PostgreSQL, SAP DB2, MinIO, Airbyte, Airflow, OpenMetadata, Grafana, Prometheus
+- **Integraciones & DevOps:** APIs REST, OData, JDBC, SFTP, Docker, Git, Deploy automatizado
+- **Gobierno & Gestión:** DAMA-DMBOK, Ofuscación de datos, Scrum, Jira
 
 ---
 
-## 📫 Contacto
+## Contacto
 
-📩 **Email:** felixcardenas19@gmail.com  
-🔗 **LinkedIn:** [Félix Cárdenas](https://www.linkedin.com/in/felix-cardenas-338952227/)  
-💼 **GitHub:** [Felo30](https://github.com/Felo30)  
+- **Email:** felixcardenas19@gmail.com
+- **LinkedIn:** [Félix Cárdenas](https://www.linkedin.com/in/felix-cardenas-338952227/)
+- **GitHub:** [Felo30](https://github.com/Felo30)
